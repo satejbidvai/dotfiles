@@ -1,0 +1,124 @@
+{
+  "[dockercompose]": {
+    "editor.autoIndent": "advanced",
+    "editor.defaultFormatter": "redhat.vscode-yaml",
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2
+  },
+  "[github-actions-workflow]": {
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "[yaml]": {
+    "editor.defaultFormatter": "redhat.vscode-yaml",
+    "diffEditor.ignoreTrimWhitespace": true
+  },
+  "[html][javascript][javascriptreact][json][jsonc][typescript][typescriptreact][css][markdown]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  },
+  "cSpell.userWords": [
+    "Bidvai",
+    "Satej",
+    "satejbidvai",
+    "sonarlint"
+  ],
+  "css.validate": false,
+  "cursor.composer.queueMessageDefaultBehavior": "steer",
+  "cursor.cpp.disabledLanguages": ["scminput"],
+  "cursor.cpp.enablePartialAccepts": true,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "diffEditor.maxComputationTime": 0,
+  "diffEditor.renderSideBySide": false,
+  "editor.accessibilitySupport": "on",
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit"
+  },
+  // Font 1 Config: Monaspace Neon
+  "editor.fontFamily": "'Monaspace Neon'",
+  "editor.fontLigatures": "'calt', 'liga', 'ss01', 'ss02', 'ss03', 'ss04', 'ss05', 'ss06', 'ss07', 'ss08', 'ss09'",
+  // Font 2 Config: Fira Code
+  // "editor.fontFamily": "'Fira Code'",
+  // "editor.fontLigatures": true,
+  // Font 3 Config: Geist Mono
+  // "editor.fontFamily": "'Geist Mono', monospace",
+  // "editor.fontLigatures": "'calt', 'ss11'",
+  "editor.fontSize": 14,
+  "editor.formatOnSave": true,
+  "editor.guides.bracketPairs": true,
+  "editor.inlineSuggest.enabled": true,
+  "editor.insertSpaces": false,
+  "editor.linkedEditing": true,
+  "editor.minimap.enabled": false,
+  "editor.minimap.renderCharacters": false,
+  "editor.multiCursorModifier": "alt",
+  "editor.stickyScroll.enabled": true,
+  "editor.suggestSelection": "first",
+  "editor.tokenColorCustomizations": {
+    "comments": "#229977"
+  },
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact"
+  },
+  "extensions.ignoreRecommendations": true,
+  "git.autofetch": true,
+  "git.autorefresh": true,
+  "git.confirmSync": true,
+  "git.suggestSmartCommit": false,
+  "gitlens.views.scm.grouped.views": {
+    "branches": true,
+    "commits": false,
+    "contributors": true,
+    "launchpad": false,
+    "remotes": true,
+    "repositories": false,
+    "searchAndCompare": false,
+    "stashes": false,
+    "tags": true,
+    "worktrees": true
+  },
+  "go.toolsManagement.autoUpdate": true,
+  "html.format.indentHandlebars": true,
+  "html.format.indentInnerHtml": true,
+  "html.format.wrapLineLength": 300,
+  "npm.packageManager": "pnpm",
+  "security.promptForLocalFileProtocolHandling": false,
+  "sonarlint.analysisExcludesStandalone": "**/*.go, **/*.gen.ts, **/*.py",
+  "sonarlint.automaticAnalysis": true,
+  "sonarlint.disableTelemetry": true,
+  "sonarlint.focusOnNewCode": false,
+  "terminal.external.linuxExec": "zsh",
+  "terminal.integrated.allowedLinkSchemes": ["file", "http", "https", "mailto", "vscode", "vscode-insiders", "copy"],
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.tabs.location": "left",
+  "js/ts.tsserver.automaticTypeAcquisition.enabled": false,
+  "js/ts.suggest.autoImports": true,
+  "js/ts.suggest.paths": true,
+  "js/ts.updateImportsOnFileMove.enabled": "always",
+  "window.confirmBeforeClose": "keyboardOnly",
+  "workbench.activityBar.orientation": "vertical",
+  "workbench.colorCustomizations": {
+    "editor.background": "#151515"
+  },
+  "workbench.editor.customLabels.patterns": {
+    "**/app/**/{page,layout,index}.{ts,tsx}": "${dirname}/${filename}.${extname}",
+    "**/index.{ts,tsx}": "${dirname}/index.${extname}"
+  },
+  "accessibility.signalOptions.volume": 0,
+  "window.nativeTabs": true,
+  "gitlens.views.commitDetails.files.layout": "list",
+  "fallow.production": true,
+  "window.autoDetectColorScheme": false,
+  "yaml.format.singleQuote": true,
+  "go.formatTool": "gofmt",
+  "workbench.colorTheme": "Atom One Dark",
+  "js/ts.experimental.useTsgo": true,
+  "window.zoomPerWindow": false,
+  "task.autoDetect": "off",
+  "workbench.agentsWindowButton.enabled": false,
+  "go.survey.prompt": false,
+  "git.detectWorktrees": true,
+  "git.showCursorWorktrees": true,
+  "window.zoomLevel": -1,
+  "gitlens.ai.enabled": false,
+  "gitlens.showWhatsNewAfterUpgrades": false,
+  "cursor.composer.editorConversationDensity": "detailed"
+}

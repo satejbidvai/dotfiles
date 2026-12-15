@@ -8,6 +8,8 @@ My macOS configuration files.
 |---|---|---|
 | `hammerspoon/` | [Hammerspoon](https://www.hammerspoon.org) | `~/.hammerspoon` |
 | `agents/` | Coding agents (Cursor, Claude Code, Codex) | `~/AGENTS.md`, `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md` |
+| `cursor/` | [Cursor](https://cursor.com) | `~/Library/Application Support/Cursor/User/settings.json` |
+| `Brewfile` | [Homebrew](https://brew.sh) | `brew bundle --file ~/dotfiles/Brewfile` |
 
 ### Hammerspoon
 
@@ -40,6 +42,28 @@ Some editors and agents save a file by writing a new copy, which replaces the sy
 ls -l ~/AGENTS.md ~/.claude/CLAUDE.md ~/.codex/AGENTS.md
 ```
 
+### Cursor
+
+Cursor does not sync settings or extensions between Macs. This repository holds them.
+
+- `cursor/settings.json` is the real file. Cursor reads it through a symlink.
+- `cursor/extensions.txt` is a list for the Cursor CLI, not a symlink target. After you add or remove an extension, run `cursor --list-extensions > ~/dotfiles/cursor/extensions.txt`.
+- Keybindings stay local.
+- Keep `~/.cursor/mcp.json` outside this repository. It holds a bearer token.
+- Keep project words (`cSpell`), terminals and lint rules in the project's own `.vscode/settings.json` or `cspell.json`.
+
+As with the agent files, check that the symlink is still a symlink after you change a setting in the Cursor UI:
+
+```bash
+ls -l "$HOME/Library/Application Support/Cursor/User/settings.json"
+```
+
+### Brewfile
+
+`Brewfile` lists personal tools only. Work tools install from the work repository. `yt-dlp` and `ffmpeg` support the `download-video` alias.
+
+To add a tool, run `brew bundle add <name> --file ~/dotfiles/Brewfile`. To find drift, run `brew bundle cleanup --file ~/dotfiles/Brewfile`.
+
 ## Set up a new Mac
 
 1. Clone the repository:
@@ -64,6 +88,19 @@ ls -l ~/AGENTS.md ~/.claude/CLAUDE.md ~/.codex/AGENTS.md
    ln -sfn ~/dotfiles/agents/AGENTS.md ~/AGENTS.md
    ln -sfn ~/dotfiles/agents/AGENTS.md ~/.claude/CLAUDE.md
    ln -sfn ~/dotfiles/agents/AGENTS.md ~/.codex/AGENTS.md
+   ```
+
+7. Install the tools:
+
+   ```bash
+   brew bundle --file ~/dotfiles/Brewfile
+   ```
+
+8. Link the Cursor settings (close Cursor first) and install the extensions. Link single files. The `User/` folder holds state and caches.
+
+   ```bash
+   ln -sfn ~/dotfiles/cursor/settings.json "$HOME/Library/Application Support/Cursor/User/settings.json"
+   xargs -L1 cursor --install-extension < ~/dotfiles/cursor/extensions.txt
    ```
 
 ## Remote play/pause
