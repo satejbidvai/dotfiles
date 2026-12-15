@@ -51,12 +51,6 @@ Cursor does not sync settings or extensions between Macs. This repository holds 
 - Keep `~/.cursor/mcp.json` outside this repository. It holds a bearer token.
 - Keep project words (`cSpell`), terminals and lint rules in the project's own `.vscode/settings.json` or `cspell.json`.
 
-As with the agent files, check that the symlink is still a symlink after you change a setting in the Cursor UI:
-
-```bash
-ls -l "$HOME/Library/Application Support/Cursor/User/settings.json"
-```
-
 ## Set up a new Mac
 
 1. Clone the repository:
