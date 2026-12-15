@@ -7,6 +7,7 @@ My macOS configuration files.
 | Folder | Tool | Links to |
 |---|---|---|
 | `hammerspoon/` | [Hammerspoon](https://www.hammerspoon.org) | `~/.hammerspoon` |
+| `agents/` | Coding agents (Cursor, Claude Code, Codex) | `~/AGENTS.md`, `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md` |
 
 ### Hammerspoon
 
@@ -27,6 +28,18 @@ To add an automation:
 
 To turn off an automation, comment out its line in `init.lua`.
 
+### Agents
+
+`agents/AGENTS.md` holds the instructions that apply to every project. Each project keeps its own instructions in its own `AGENTS.md`.
+
+Cursor, Claude Code and Codex read this one file through symlinks. Claude Code reads user-level instructions only from the name `CLAUDE.md`, so its link has that name.
+
+Some editors and agents save a file by writing a new copy, which replaces the symlink with a real file. After you edit through a link, make sure that all three paths are still symlinks:
+
+```bash
+ls -l ~/AGENTS.md ~/.claude/CLAUDE.md ~/.codex/AGENTS.md
+```
+
 ## Set up a new Mac
 
 1. Clone the repository:
@@ -44,6 +57,14 @@ To turn off an automation, comment out its line in `init.lua`.
 3. Give Hammerspoon Accessibility permission (System Settings → Privacy & Security → Accessibility).
 4. In the Hammerspoon menu, click **Reload Config**. After this, the config reloads automatically when you save a `.lua` file.
 5. Set up [Remote play/pause](#remote-playpause).
+6. Link the agent instructions:
+
+   ```bash
+   mkdir -p ~/.claude ~/.codex
+   ln -sfn ~/dotfiles/agents/AGENTS.md ~/AGENTS.md
+   ln -sfn ~/dotfiles/agents/AGENTS.md ~/.claude/CLAUDE.md
+   ln -sfn ~/dotfiles/agents/AGENTS.md ~/.codex/AGENTS.md
+   ```
 
 ## Remote play/pause
 
