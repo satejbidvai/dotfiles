@@ -3,12 +3,11 @@
 - Do not run tests unless explicitly requested
 - Run Playwright and browser-mode Vitest outside the sandbox. Inside it, the "Executable doesn't exist" error is false. Do not install browsers
 - When writing comments, plans or documentation, use ASD-STE100 Simplified Technical English (STE)
-- `cli-q` replaces raw `gh`, transcript searches, and Executor reads of Jira and Harness. Run `cli-q <noun>` to list its verbs:
+- For the tasks below, use `cli-q` instead of `gh`, transcript searches, or Executor reads. Run `cli-q <noun>` to list its verbs:
   - PRs: `cli-q pr view|diff|watch`. To wait for any PR news (comments, reviews, CI, conflicts, merge): `cli-q pr watch`
   - Review threads: `cli-q thread list|view|reply|resolve`
-  - Branch vs the default branch, and worktrees: `cli-q branch view|diff`, `cli-q wt list`
-  - Jira tickets and Harness CI failures: `cli-q jira view|search`, `cli-q harness logs <link>`
+  - Branch vs the default branch, and worktrees: `cli-q branch view`, `cli-q wt list`
+  - Jira tickets and Harness CI failures: `cli-q jira view|search|create|move`, `cli-q harness logs <link>`
   - Past agent sessions: `cli-q session search <words>` (by topic) and `cli-q call search <regex>` (exact shell commands, MCP calls and file reads)
 - Add `--paginate` to every `gh api` call that returns an array
-- Use Executor MCP for Figma, Jira and Harness links.
 - To add images to a PR, reference local paths in the body (`![alt](./after.png)`) and pass each file with `--attach` to `gh pr create`, `gh pr edit`, or `gh pr comment`
